@@ -1,27 +1,27 @@
 {
-    "last_updated": "11월 28일 04:27",
+    "last_updated": "12월 01일 11:25",
     "market_sentiment": "Red",
     "macro_indicators": {
-        "KOSPI": 4915.68,
-        "KOSDAQ": 708.99,
-        "USD_KRW": 1333.9
+        "KOSPI": 5284.58,
+        "KOSDAQ": 731.72,
+        "USD_KRW": 1327.48
     },
     "market_overview": {
         "KOSPI": {
-            "price": "4,915.68",
-            "change": "204.47",
-            "change_pct": "4.34",
-            "foreign": "+11,625",
-            "institution": "+2,190",
-            "individual": "-17,916"
+            "price": "5,284.58",
+            "change": "63.41",
+            "change_pct": "1.21",
+            "foreign": "+9,571",
+            "institution": "-4,366",
+            "individual": "-13,921"
         },
         "KOSDAQ": {
-            "price": "708.99",
-            "change": "53.28",
-            "change_pct": "8.13",
-            "foreign": "+2,970",
-            "institution": "+5,879",
-            "individual": "-8,828"
+            "price": "731.72",
+            "change": "-4.83",
+            "change_pct": "-0.66",
+            "foreign": "+1,485",
+            "institution": "-1,032",
+            "individual": "-425"
         }
     },
     "top_momentum_stocks": [
@@ -30,110 +30,110 @@
             "symbol": "068270",
             "name": "셀트리온",
             "sector": "바이오",
-            "price": 221000,
-            "ma50": 194488,
-            "ma200": 190656,
+            "price": 222500,
+            "ma50": 196274,
+            "ma200": 190866,
             "high52w": 236666,
-            "return_3mo_pct": 15.53
-        },
-        {
-            "ticker": "251270",
-            "symbol": "251270",
-            "name": "넷마블",
-            "sector": "게임",
-            "price": 32250,
-            "ma50": 33739,
-            "ma200": 41675,
-            "high52w": 57016,
-            "return_3mo_pct": -11.16
-        },
-        {
-            "ticker": "035720",
-            "symbol": "035720",
-            "name": "카카오",
-            "sector": "서비스",
-            "price": 31050,
-            "ma50": 31710,
-            "ma200": 40501,
-            "high52w": 63710,
-            "return_3mo_pct": -13.75
+            "return_3mo_pct": 17.79
         },
         {
             "ticker": "034730",
             "symbol": "034730",
             "name": "SK",
             "sector": "지주사",
-            "price": 477000,
-            "ma50": 508140,
-            "ma200": 503820,
+            "price": 549000,
+            "ma50": 507640,
+            "ma200": 506000,
             "high52w": 855672,
-            "return_3mo_pct": -14.21
-        },
-        {
-            "ticker": "096770",
-            "symbol": "096770",
-            "name": "SK이노베이션",
-            "sector": "배터리",
-            "price": 96000,
-            "ma50": 130392,
-            "ma200": 121766,
-            "high52w": 163200,
-            "return_3mo_pct": -14.29
-        },
-        {
-            "ticker": "373220",
-            "symbol": "373220",
-            "name": "LG에너지솔루션",
-            "sector": "배터리",
-            "price": 316500,
-            "ma50": 357300,
-            "ma200": 379035,
-            "high52w": 484500,
-            "return_3mo_pct": -14.57
+            "return_3mo_pct": 0.73
         },
         {
             "ticker": "207940",
             "symbol": "207940",
             "name": "삼성바이오로직스",
             "sector": "바이오",
-            "price": 1351000,
-            "ma50": 1379292,
-            "ma200": 1473003,
+            "price": 1300000,
+            "ma50": 1375672,
+            "ma200": 1468663,
             "high52w": 1965000,
-            "return_3mo_pct": -15.24
+            "return_3mo_pct": -14.36
+        },
+        {
+            "ticker": "373220",
+            "symbol": "373220",
+            "name": "LG에너지솔루션",
+            "sector": "배터리",
+            "price": 322500,
+            "ma50": 355520,
+            "ma200": 378285,
+            "high52w": 484500,
+            "return_3mo_pct": -14.68
+        },
+        {
+            "ticker": "035720",
+            "symbol": "035720",
+            "name": "카카오",
+            "sector": "서비스",
+            "price": 31000,
+            "ma50": 31600,
+            "ma200": 40226,
+            "high52w": 63710,
+            "return_3mo_pct": -15.18
         },
         {
             "ticker": "036570",
             "symbol": "036570",
             "name": "엔씨소프트",
             "sector": "게임",
-            "price": 189000,
-            "ma50": 203368,
-            "ma200": 230557,
+            "price": 185300,
+            "ma50": 202738,
+            "ma200": 230298,
             "high52w": 338000,
-            "return_3mo_pct": -15.25
+            "return_3mo_pct": -17.46
         },
         {
-            "ticker": "003550",
-            "symbol": "003550",
-            "name": "LG",
-            "sector": "지주사",
-            "price": 93300,
-            "ma50": 100468,
-            "ma200": 101595,
-            "high52w": 164407,
-            "return_3mo_pct": -17.83
+            "ticker": "006400",
+            "symbol": "006400",
+            "name": "삼성SDI",
+            "sector": "배터리",
+            "price": 474500,
+            "ma50": 503370,
+            "ma200": 497597,
+            "high52w": 712000,
+            "return_3mo_pct": -17.76
+        },
+        {
+            "ticker": "251270",
+            "symbol": "251270",
+            "name": "넷마블",
+            "sector": "게임",
+            "price": 30600,
+            "ma50": 33607,
+            "ma200": 41480,
+            "high52w": 57016,
+            "return_3mo_pct": -18.83
         },
         {
             "ticker": "051910",
             "symbol": "051910",
             "name": "LG화학",
             "sector": "화학",
-            "price": 220500,
-            "ma50": 243142,
-            "ma200": 297388,
+            "price": 225000,
+            "ma50": 241262,
+            "ma200": 296528,
             "high52w": 429500,
-            "return_3mo_pct": -19.67
+            "return_3mo_pct": -19.64
+        },
+        {
+            "ticker": "003550",
+            "symbol": "003550",
+            "name": "LG",
+            "sector": "지주사",
+            "price": 93100,
+            "ma50": 99686,
+            "ma200": 101637,
+            "high52w": 164407,
+            "return_3mo_pct": -21.37
         }
     ],
     "sector_performance": [
