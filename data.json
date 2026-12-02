@@ -1,27 +1,27 @@
 {
-    "last_updated": "12월 01일 11:25",
+    "last_updated": "12월 02일 17:58",
     "market_sentiment": "Red",
     "macro_indicators": {
         "KOSPI": 5284.58,
         "KOSDAQ": 731.72,
-        "USD_KRW": 1327.48
+        "USD_KRW": 1325.47
     },
     "market_overview": {
         "KOSPI": {
-            "price": "5,284.58",
-            "change": "63.41",
-            "change_pct": "1.21",
-            "foreign": "+9,571",
-            "institution": "-4,366",
-            "individual": "-13,921"
+            "price": "5,348.86",
+            "change": "64.28",
+            "change_pct": "1.22",
+            "foreign": "+10,197",
+            "institution": "-9,737",
+            "individual": "-9,320"
         },
         "KOSDAQ": {
-            "price": "731.72",
-            "change": "-4.83",
-            "change_pct": "-0.66",
-            "foreign": "+1,485",
-            "institution": "-1,032",
-            "individual": "-425"
+            "price": "732.20",
+            "change": "0.48",
+            "change_pct": "0.07",
+            "foreign": "+1,863",
+            "institution": "-1,396",
+            "individual": "-413"
         }
     },
     "top_momentum_stocks": [
